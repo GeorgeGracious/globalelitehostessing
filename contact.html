@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5NL0S5DMB"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-L5NL0S5DMB'); </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Global Elite Hostessing Agency | Book Professional Hostesses</title>
+    <meta name="description" content="Contact Global Elite Hostessing Agency for professional event staff in Cameroon. Book hostesses for corporate events, weddings, brand activations, and more.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- Purple Rain Effect -->
+    <div class="purple-rain" id="purpleRain"></div>
+    
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/Logo/logo2.png" alt="Global Elite Hostessing Agency Logo" class="logo-img">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero-section">
+        <div class="contact-hero-overlay"></div>
+        <div class="contact-hero-content">
+            <h1 class="contact-hero-title" data-aos="fade-up" data-aos-duration="1000">Let's Create Your Perfect Event</h1>
+            <p class="contact-hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">Professional Hostessing Services Across Cameroon</p>
+<div class="contact-hero-stats" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+    <div class="stat-item">
+        <h3 class="stat-number" data-counter="60" data-counter-type="events">0</h3>
+        <p class="stat-label">Events Completed</p>
+    </div>
+    <div class="stat-item">
+        <h3 class="stat-number" data-counter="98" data-counter-type="satisfaction">0</h3>
+        <p class="stat-label">Client Satisfaction</p>
+    </div>
+    <div class="stat-item">
+        <h3 class="stat-number" data-counter="20" data-counter-type="staff">0</h3>
+        <p class="stat-label">Professional Staff</p>
+    </div>
+    <div class="stat-item">
+        <h3 class="stat-number" data-counter="24">0</h3>
+        <p class="stat-label">Hours Response</p>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Decorative Line Break 1 -->
+    <div class="decorative-divider decorative-bg-1">
+        <div class="divider-line"></div>
+        <div class="divider-icon">
+            <i class="fas fa-envelope"></i>
+        </div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section container-custom py-5">
+        <div class="row">
+            <!-- Contact Form -->
+            <div class="col-lg-8 mb-5" data-aos="fade-right" data-aos-duration="800">
+                <div class="contact-form-card">
+                    <h2 class="form-title text-center mb-4">Request a Quote</h2>
+                    <p class="form-subtitle text-center mb-5">Fill out the form below and we'll contact you within 24 hours</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="fullName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="fullName" name="fullName" required>
+                                    <div class="form-error" id="nameError"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="form-error" id="emailError"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone / WhatsApp Number *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    <div class="form-error" id="phoneError"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="eventType" class="form-label">Event Type *</label>
+                                    <select class="form-control" id="eventType" name="eventType" required>
+                                        <option value="">Select Event Type</option>
+                                        <option value="corporate">Corporate Event</option>
+                                        <option value="wedding">Wedding</option>
+                                        <option value="brand-activation">Brand Activation</option>
+                                        <option value="private-party">Private Party</option>
+                                        <option value="promotional">Promotional Event</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <div class="form-error" id="eventTypeError"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="eventDate" class="form-label">Event Date *</label>
+                                    <input type="date" class="form-control" id="eventDate" name="eventDate" required>
+                                    <div class="form-error" id="dateError"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <label for="location" class="form-label">Event Location *</label>
+                                    <input type="text" class="form-control" id="location" name="location" placeholder="City, Venue" required>
+                                    <div class="form-error" id="locationError"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 mb-4">
+                                <div class="form-group">
+                                    <label for="hostessCount" class="form-label">Number of Hostesses Needed *</label>
+                                    <select class="form-control" id="hostessCount" name="hostessCount" required>
+                                        <option value="">Select Number</option>
+                                        <option value="1-3">1-3 Hostesses</option>
+                                        <option value="4-6">4-6 Hostesses</option>
+                                        <option value="7-10">7-10 Hostesses</option>
+                                        <option value="10+">10+ Hostesses</option>
+                                        <option value="not-sure">Not Sure Yet</option>
+                                    </select>
+                                    <div class="form-error" id="hostessCountError"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 mb-4">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Additional Details / Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us more about your event, specific requirements, or any questions you have..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-submit text-center">
+                            <button type="submit" class="cta-button" id="submitBtn">
+                                <span class="btn-text">Send Request</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i> Sending...
+                                </span>
+                            </button>
+                        </div>
+
+                        <div class="form-message mt-3" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-4" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                <!-- WhatsApp Quick Contact -->
+                <div class="contact-info-card whatsapp-card mb-4">
+                    <div class="card-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4 class="text-center">Chat With Us on WhatsApp</h4>
+                    <p class="text-center">Get instant responses and quick quotes via WhatsApp</p>
+                    <a href="https://wa.me/237689948144" class="cta-button whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        Start WhatsApp Chat
+                    </a>
+                    <div class="whatsapp-number text-center">
+                        <i class="fas fa-phone"></i>
+                        +237 689 94 81 44
+                    </div>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="contact-info-card details-card mb-4">
+                    <h4 class="text-center">Contact Information</h4>
+                    <div class="contact-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="detail-content text-center">
+                            <h5 class="text-center">Location</h5>
+                            <p class="text-center">Tiko / Buea, Southwest Region<br>Cameroon</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="detail-content text-center">
+                            <h5 class="text-center">Email</h5>
+                            <p class="text-center">eliteglobal225@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="detail-content text-center">
+                            <h5 class="text-center">Business Hours</h5>
+                            <p class="text-center">Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Available on Request</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="contact-info-card social-card">
+                    <h4 class="text-center">Follow Us</h4>
+                    <p class="text-center">Stay updated with our latest events and success stories</p>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr"
+                           class="social-link-fixed" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/237689948144" class="social-link-fixed" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Line Break 2 -->
+    <div class="decorative-divider decorative-bg-2">
+        <div class="divider-line"></div>
+        <div class="divider-icon">
+            <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Map Section -->
+    <section class="map-section container-custom py-5">
+        <div class="text-center mb-5">
+            <h2 class="main-heading hover-color-change" data-aos="fade-up" data-aos-duration="800">
+                <i class="fas fa-location-dot icon-left"></i>
+                Our Location
+            </h2>
+            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">Based in Tiko, Serving All of Cameroon</p>
+        </div>
+
+        <div class="map-container" data-aos="zoom-in" data-aos-duration="800">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3968.788767145565!2d9.35250817451608!3d4.07594484904001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105fbf6c2067c313%3A0xdbec7e4a2c5b2424!2sTiko!5e0!3m2!1sen!2scm!4v1731058880000!5m2!1sen!2scm"
+                width="100%"
+                height="400"
+                style="border:0; border-radius: 15px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="service-areas text-center mt-5">
+            <h4 class="areas-title" data-aos="fade-up">Areas We Serve</h4>
+            <div class="areas-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="area-item">
+                    <i class="fas fa-city"></i>
+                    <span>Tiko</span>
+                </div>
+                <div class="area-item">
+                    <i class="fas fa-mountain"></i>
+                    <span>Buea</span>
+                </div>
+                <div class="area-item">
+                    <i class="fas fa-umbrella-beach"></i>
+                    <span>Limbe</span>
+                </div>
+                <div class="area-item">
+                    <i class="fas fa-building"></i>
+                    <span>Douala</span>
+                </div>
+                <div class="area-item">
+                    <i class="fas fa-university"></i>
+                    <span>Yaoundé</span>
+                </div>
+                <div class="area-item">
+                    <i class="fas fa-map"></i>
+                    <span>And others in Cameroon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Line Break 3 -->
+    <div class="decorative-divider decorative-bg-1">
+        <div class="divider-line"></div>
+        <div class="divider-icon">
+            <i class="fas fa-paper-plane"></i>
+        </div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="contact-cta-section py-5">
+        <div class="container-custom text-center">
+            <div class="cta-content" data-aos="fade-up" data-aos-duration="800">
+                <h2 class="cta-title">Ready to Elevate Your Event?</h2>
+                <p class="cta-text">
+                    Don't wait - contact us today and let's discuss how we can make your event extraordinary with our professional hostessing services.
+                </p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/237689948144" class="cta-button" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp Now
+                    </a>
+                    <a href="tel:+237689948144" class="cta-button view-all-services">
+                        <i class="fas fa-phone"></i>
+                        Call Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container-custom py-5">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800">
+                    <img src="assets/Logo/logo2.png" alt="Global Elite Logo" class="footer-logo mb-3">
+                    <h4 class="footer-heading">Global Elite Hostessing Agency</h4>
+                    <p class="footer-text">
+                        Cameroon's premier partner for professional hostessing and event services. Excellence in every event, elegance in every detail.
+                    </p>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="hover-color-change">Home</a></li>
+                        <li><a href="about.html" class="hover-color-change">About Us</a></li>
+                        <li><a href="services.html" class="hover-color-change">Services</a></li>
+                        <li><a href="blog.html" class="hover-color-change">Blog</a></li>
+                        <li><a href="contact.html" class="hover-color-change">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="services.html" class="hover-color-change">Event Planning</a></li>
+                        <li><a href="services.html" class="hover-color-change">Corporate Functions</a></li>
+                        <li><a href="services.html" class="hover-color-change">Awards Ceremonies</a></li>
+                        <li><a href="services.html" class="hover-color-change">Brand Openings</a></li>
+                        <li><a href="services.html" class="hover-color-change">Hostessing Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <h5 class="footer-heading">Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tiko, Southwest Region<br>Cameroon</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>eliteglobal225@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+237 689 94 81 44</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+237 650 51 28 12</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="social-links mt-3">
+                        <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr"
+                          class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center mt-4 pt-4">
+                <p>&copy; 2025 Global Elite Hostessing Agency. All Rights Reserved.</p>
+                <p class="footer-tagline">Excellence • Elegance • Professionalism</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
