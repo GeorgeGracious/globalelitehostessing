@@ -2,107 +2,81 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5NL0S5DMB"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-L5NL0S5DMB'); </script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - Global Elite Hostessing Agency</title>
-    
-    <!-- Bootstrap CSS for responsive grid system -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Font Awesome for social media icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Google Fonts for beautiful typography -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <!-- AOS Library for Scroll Animations -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
-    <!-- Purple Rain Effect Container - Creates falling purple raindrops -->
     <div class="purple-rain" id="purpleRain"></div>
-    
-    <!-- Background Pattern -->
     <div class="background-pattern"></div>
-    
-    <!-- Navigation Bar - Sticky navigation with logo and menu links -->
+
     <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
         <div class="container">
-            <!-- Logo -->
             <a class="navbar-brand" href="index.html">
                 <img src="assets/Logo/logo2.png" alt="Global Elite Hostessing Agency Logo" class="logo-img">
             </a>
-            
-            <!-- Mobile Menu Toggle Button -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            
-            <!-- Navigation Menu Links -->
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="blog.html">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html" data-i18n="nav_about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html" data-i18n="nav_blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    <li class="nav-item dropdown lang-switcher-item ms-lg-2 mt-2 mt-lg-0">
+                        <button class="lang-dropdown-btn" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span id="currentFlag">&#127468;&#127463;</span>
+                            <span id="currentCode">EN</span>
+                            <i class="fas fa-chevron-down lang-chevron"></i>
+                        </button>
+                        <ul class="dropdown-menu lang-dropdown-menu" aria-labelledby="langDropdown">
+                            <li><button class="lang-option" onclick="switchLanguage('en')" data-lang="en"><span class="lang-flag-opt">&#127468;&#127463;</span><span class="lang-name-opt">English</span><span class="lang-abbr-opt">EN</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('fr')" data-lang="fr"><span class="lang-flag-opt">&#127467;&#127479;</span><span class="lang-name-opt">Fran&ccedil;ais</span><span class="lang-abbr-opt">FR</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('es')" data-lang="es"><span class="lang-flag-opt">&#127466;&#127480;</span><span class="lang-name-opt">Espa&ntilde;ol</span><span class="lang-abbr-opt">ES</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('de')" data-lang="de"><span class="lang-flag-opt">&#127465;&#127466;</span><span class="lang-name-opt">Deutsch</span><span class="lang-abbr-opt">DE</span></button></li>
+                        </ul>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-    
-    <!-- About Hero Section -->
+
     <section class="about-hero-section">
         <div class="about-hero-overlay"></div>
         <div class="about-hero-content">
-            <h1 class="about-hero-title" data-aos="fade-up" data-aos-duration="1000">Our Story</h1>
-            <p class="about-hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">Excellence in Every Event Since Our Inception</p>
+            <h1 class="about-hero-title" data-aos="fade-up" data-aos-duration="1000" data-i18n="about_hero_title">Our Story</h1>
+            <p class="about-hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-i18n="about_hero_subtitle">Excellence in Every Event Since Our Inception</p>
             <div class="about-hero-stats" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="60">0</h3>
-                    <p class="stat-label">Events Hosted</p>
+                    <p class="stat-label" data-i18n="about_stat1">Events Hosted</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="20">0</h3>
-                    <p class="stat-label">Professional Hostesses</p>
+                    <p class="stat-label" data-i18n="about_stat2">Professional Hostesses</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="98">0</h3>
-                    <p class="stat-label">Client Satisfaction</p>
+                    <p class="stat-label" data-i18n="about_stat3">Client Satisfaction</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="5">0</h3>
-                    <p class="stat-label">Years of Excellence</p>
+                    <p class="stat-label" data-i18n="about_stat4">Years of Excellence</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 1 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Our Story Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="our-story-section container-custom py-5">
         <div class="row align-items-center">
             <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right" data-aos-duration="800">
@@ -111,174 +85,106 @@
             <div class="col-lg-6 text-content" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                 <h2 class="section-title hover-color-change">
                     <i class="fas fa-history icon-left"></i>
-                    Our Humble Beginnings
+                    <span data-i18n="about_story_title">Our Humble Beginnings</span>
                 </h2>
-                <p class="section-text hover-text-effect">
-                    Global Elite Hostessing Agency was born from a simple yet powerful vision: to elevate the standards of event staffing in Cameroon. Founded in 2019 by <strong>Miss Elizabeth Efuet</strong>, we set out to create an agency that would redefine excellence in the industry.
-                </p>
-                <p class="section-text hover-text-effect">
-                    What started as a small team of dedicated professionals has grown into Cameroon's premier hostessing agency. Our journey began in the heart of Tiko, where we served our first corporate client with just five hostesses. The overwhelming positive response and demand for our services confirmed that there was a genuine need for professional, elegant event staffing.
-                </p>
-                <p class="section-text hover-text-effect">
-                    Through dedication, impeccable service, and an unwavering commitment to quality, we quickly expanded our reach across the Southwest Region, serving clients in Douala, Limbe, Buea, and beyond. Each event became an opportunity to showcase our professionalism and build our reputation as the go-to agency for premium event services.
-                </p>
+                <p class="section-text hover-text-effect" data-i18n="about_story_p1">Global Elite Hostessing Agency was born from a simple yet powerful vision: to elevate the standards of event staffing in Cameroon. Founded in 2019 by Miss Elizabeth Efuet, we set out to create an agency that would redefine excellence in the industry.</p>
+                <p class="section-text hover-text-effect" data-i18n="about_story_p2">What started as a small team of dedicated professionals has grown into Cameroon's premier hostessing agency. Our journey began in the heart of Tiko, where we served our first corporate client with just five hostesses. The overwhelming positive response confirmed that there was a genuine need for professional, elegant event staffing.</p>
+                <p class="section-text hover-text-effect" data-i18n="about_story_p3">Through dedication, impeccable service, and an unwavering commitment to quality, we quickly expanded our reach across the Southwest Region, serving clients in Douala, Limbe, Buea, and beyond. Each event became an opportunity to showcase our professionalism and build our reputation.</p>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 2 -->
-    <div class="decorative-divider decorative-bg-2">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-sparkles"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Mission & Vision Section -->
+
+    <div class="decorative-divider decorative-bg-2"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-sparkles"></i></div><div class="divider-line"></div></div>
+
     <section class="mission-vision-section py-5">
         <div class="container-custom">
             <div class="row">
                 <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-duration="800">
                     <div class="mission-vision-card mission-card">
-                        <div class="card-icon">
-                            <i class="fas fa-bullseye"></i>
-                        </div>
-                        <h3 class="card-title">Our Mission</h3>
-                        <p class="card-text">
-                            To provide exceptional, professional hostessing services that elevate every event experience. We are committed to delivering excellence through carefully selected, thoroughly trained hostesses who embody sophistication, intelligence, and impeccable service standards.
-                        </p>
-                        <p class="card-text">
-                            We strive to understand and exceed our clients' expectations, creating memorable experiences that reflect their vision and brand identity. Our mission extends beyond staffing – we aim to become an integral part of our clients' success stories.
-                        </p>
+                        <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3 class="card-title" data-i18n="about_mission_title">Our Mission</h3>
+                        <p class="card-text" data-i18n="about_mission_p1">To provide exceptional, professional hostessing services that elevate every event experience. We are committed to delivering excellence through carefully selected, thoroughly trained hostesses who embody sophistication, intelligence, and impeccable service standards.</p>
+                        <p class="card-text" data-i18n="about_mission_p2">We strive to understand and exceed our clients' expectations, creating memorable experiences that reflect their vision and brand identity. Our mission extends beyond staffing – we aim to become an integral part of our clients' success stories.</p>
                     </div>
                 </div>
                 <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
                     <div class="mission-vision-card vision-card">
-                        <div class="card-icon">
-                            <i class="fas fa-eye"></i>
-                        </div>
-                        <h3 class="card-title">Our Vision</h3>
-                        <p class="card-text">
-                            To be recognized as Cameroon's leading hostessing agency, setting the standard for professionalism and excellence in the events industry. We envision expanding our services across Central Africa while maintaining our commitment to quality and personalized service.
-                        </p>
-                        <p class="card-text">
-                            We aspire to create opportunities for young professionals in Cameroon, empowering them with skills that transcend event management and contribute to their personal and professional growth. Our vision includes building a legacy of excellence that inspires future generations in the hospitality industry.
-                        </p>
+                        <div class="card-icon"><i class="fas fa-eye"></i></div>
+                        <h3 class="card-title" data-i18n="about_vision_title">Our Vision</h3>
+                        <p class="card-text" data-i18n="about_vision_p1">To be recognized as Cameroon's leading hostessing agency, setting the standard for professionalism and excellence in the events industry. We envision expanding our services across Central Africa while maintaining our commitment to quality and personalized service.</p>
+                        <p class="card-text" data-i18n="about_vision_p2">We aspire to create opportunities for young professionals in Cameroon, empowering them with skills that transcend event management and contribute to their personal and professional growth.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 3 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Our Values Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="values-section container-custom py-5">
         <div class="text-center mb-5">
             <h2 class="main-heading hover-color-change" data-aos="fade-up" data-aos-duration="800">
                 <i class="fas fa-gem icon-left"></i>
-                Our Core Values
+                <span data-i18n="about_values_heading">Our Core Values</span>
             </h2>
-            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">The principles that guide everything we do</p>
+            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200" data-i18n="about_values_sub">The principles that guide everything we do</p>
         </div>
-        
         <div class="row">
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-award"></i>
-                    </div>
-                    <h4 class="value-title">Excellence</h4>
-                    <p class="value-text">
-                        We never settle for mediocrity. Every detail matters, and we strive for perfection in every aspect of our service delivery.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-award"></i></div>
+                    <h4 class="value-title" data-i18n="val1_title">Excellence</h4>
+                    <p class="value-text" data-i18n="val1_text">We never settle for mediocrity. Every detail matters, and we strive for perfection in every aspect of our service delivery.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h4 class="value-title">Professionalism</h4>
-                    <p class="value-text">
-                        Our team maintains the highest standards of conduct, appearance, and service delivery in every interaction.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                    <h4 class="value-title" data-i18n="val2_title">Professionalism</h4>
+                    <p class="value-text" data-i18n="val2_text">Our team maintains the highest standards of conduct, appearance, and service delivery in every interaction.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-heart"></i>
-                    </div>
-                    <h4 class="value-title">Passion</h4>
-                    <p class="value-text">
-                        We genuinely love what we do. Our passion for creating unforgettable experiences drives our commitment to excellence.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h4 class="value-title" data-i18n="val3_title">Passion</h4>
+                    <p class="value-text" data-i18n="val3_text">We genuinely love what we do. Our passion for creating unforgettable experiences drives our commitment to excellence.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h4 class="value-title">Teamwork</h4>
-                    <p class="value-text">
-                        We believe in the power of collaboration. Our team works seamlessly together to deliver exceptional results.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-users"></i></div>
+                    <h4 class="value-title" data-i18n="val4_title">Teamwork</h4>
+                    <p class="value-text" data-i18n="val4_text">We believe in the power of collaboration. Our team works seamlessly together to deliver exceptional results.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="400">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-lightbulb"></i>
-                    </div>
-                    <h4 class="value-title">Innovation</h4>
-                    <p class="value-text">
-                        We continuously seek new ways to improve our services and stay ahead of industry trends and client expectations.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h4 class="value-title" data-i18n="val5_title">Innovation</h4>
+                    <p class="value-text" data-i18n="val5_text">We continuously seek new ways to improve our services and stay ahead of industry trends and client expectations.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="500">
                 <div class="value-card">
-                    <div class="value-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h4 class="value-title">Reliability</h4>
-                    <p class="value-text">
-                        Clients trust us to deliver on our promises. We are dependable, punctual, and consistent in our service quality.
-                    </p>
+                    <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4 class="value-title" data-i18n="val6_title">Reliability</h4>
+                    <p class="value-text" data-i18n="val6_text">Clients trust us to deliver on our promises. We are dependable, punctual, and consistent in our service quality.</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 4 -->
-    <div class="decorative-divider decorative-bg-2">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-sparkles"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Team Section -->
+
+    <div class="decorative-divider decorative-bg-2"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-sparkles"></i></div><div class="divider-line"></div></div>
+
     <section class="team-section container-custom py-5">
         <div class="text-center mb-5">
             <h2 class="main-heading hover-color-change" data-aos="fade-up" data-aos-duration="800">
                 <i class="fas fa-users icon-left"></i>
-                Meet Our Leadership
+                <span data-i18n="about_team_heading">Meet Our Leadership</span>
             </h2>
-            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">The visionaries behind Global Elite's success</p>
+            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200" data-i18n="about_team_sub">The visionaries behind Global Elite's success</p>
         </div>
-        
         <div class="row justify-content-center">
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800">
                 <div class="team-card">
@@ -286,27 +192,17 @@
                         <img src="assets/img/11.jpeg" alt="Founder & CEO" class="img-fluid">
                         <div class="team-overlay">
                             <div class="team-social">
-                                <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-whatsapp"></i>
-                                </a>
-                                <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr" class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-facebook"></i>
-                                </a>
-                                <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-instagram"></i>
-                                </a>
-                                <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-tiktok"></i>
-                                </a>
+                                <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                                <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr" class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                                <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
                             </div>
                         </div>
                     </div>
                     <div class="team-info">
                         <h4 class="team-name">Elizabeth Efuet</h4>
-                        <p class="team-position">Founder & CEO</p>
-                        <p class="team-bio">
-                            With over 8 years of experience in hospitality and event management, Elizabeth founded Global Elite with a vision to revolutionize event staffing in Cameroon.
-                        </p>
+                        <p class="team-position" data-i18n="team1_position">Founder &amp; CEO</p>
+                        <p class="team-bio" data-i18n="team1_bio">With over 8 years of experience in hospitality and event management, Elizabeth founded Global Elite with a vision to revolutionize event staffing in Cameroon.</p>
                     </div>
                 </div>
             </div>
@@ -316,21 +212,15 @@
                         <img src="assets/img/3.jpeg" alt="Event Excellence" class="img-fluid">
                         <div class="team-overlay">
                             <div class="team-social">
-                                <a href="services.html" class="social-link-fixed" aria-label="View Services">
-                                    <i class="fas fa-eye"></i>
-                                </a>
-                                <a href="contact.html" class="social-link-fixed" aria-label="Book Now">
-                                    <i class="fas fa-calendar"></i>
-                                </a>
+                                <a href="services.html" class="social-link-fixed" aria-label="View Services"><i class="fas fa-eye"></i></a>
+                                <a href="contact.html" class="social-link-fixed" aria-label="Book Now"><i class="fas fa-calendar"></i></a>
                             </div>
                         </div>
                     </div>
                     <div class="team-info">
-                        <h4 class="team-name">Event Excellence</h4>
-                        <p class="team-position">Our Signature</p>
-                        <p class="team-bio">
-                            Every event we host reflects our commitment to perfection. From corporate galas to intimate gatherings, we deliver unparalleled professionalism and elegance.
-                        </p>
+                        <h4 class="team-name" data-i18n="team2_name">Event Excellence</h4>
+                        <p class="team-position" data-i18n="team2_position">Our Signature</p>
+                        <p class="team-bio" data-i18n="team2_bio">Every event we host reflects our commitment to perfection. From corporate galas to intimate gatherings, we deliver unparalleled professionalism and elegance.</p>
                     </div>
                 </div>
             </div>
@@ -340,89 +230,48 @@
                         <img src="assets/img/7.jpeg" alt="Professional Team" class="img-fluid">
                         <div class="team-overlay">
                             <div class="team-social">
-                                <a href="services.html" class="social-link-fixed" aria-label="Our Team">
-                                    <i class="fas fa-users"></i>
-                                </a>
-                                <a href="contact.html" class="social-link-fixed" aria-label="Elite Service">
-                                    <i class="fas fa-star"></i>
-                                </a>
+                                <a href="services.html" class="social-link-fixed" aria-label="Our Team"><i class="fas fa-users"></i></a>
+                                <a href="contact.html" class="social-link-fixed" aria-label="Elite Service"><i class="fas fa-star"></i></a>
                             </div>
                         </div>
                     </div>
                     <div class="team-info">
-                        <h4 class="team-name">Elite Team</h4>
-                        <p class="team-position">Our Strength</p>
-                        <p class="team-bio">
-                            Our carefully selected team of professional hostesses represents the best in the industry. Trained to perfection, they embody the Global Elite standard.
-                        </p>
+                        <h4 class="team-name" data-i18n="team3_name">Elite Team</h4>
+                        <p class="team-position" data-i18n="team3_position">Our Strength</p>
+                        <p class="team-bio" data-i18n="team3_bio">Our carefully selected team of professional hostesses represents the best in the industry. Trained to perfection, they embody the Global Elite standard.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 5 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Training & Standards Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="training-section container-custom py-5">
         <div class="row align-items-center">
             <div class="col-lg-6 mb-4 mb-lg-0 text-content" data-aos="fade-right" data-aos-duration="800">
                 <h2 class="section-title hover-color-change">
                     <i class="fas fa-graduation-cap icon-left"></i>
-                    Our Training Excellence
+                    <span data-i18n="about_training_title">Our Training Excellence</span>
                 </h2>
-                <p class="section-text hover-text-effect">
-                    At Global Elite, we believe that exceptional service begins with exceptional training. Our hostesses undergo a rigorous selection process followed by comprehensive training that covers every aspect of professional event hosting.
-                </p>
+                <p class="section-text hover-text-effect" data-i18n="about_training_p1">At Global Elite, we believe that exceptional service begins with exceptional training. Our hostesses undergo a rigorous selection process followed by comprehensive training that covers every aspect of professional event hosting.</p>
                 <div class="training-features">
-                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="100">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Advanced Etiquette & Protocol</span>
-                    </div>
-                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Customer Service Excellence</span>
-                    </div>
-                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="300">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Event Management Fundamentals</span>
-                    </div>
-                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="400">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Crisis Management & Problem Solving</span>
-                    </div>
-                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="500">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Cultural Sensitivity & Diversity Training</span>
-                    </div>
+                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="100"><i class="fas fa-check-circle"></i><span data-i18n="training_f1">Advanced Etiquette &amp; Protocol</span></div>
+                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200"><i class="fas fa-check-circle"></i><span data-i18n="training_f2">Customer Service Excellence</span></div>
+                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="300"><i class="fas fa-check-circle"></i><span data-i18n="training_f3">Event Management Fundamentals</span></div>
+                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="400"><i class="fas fa-check-circle"></i><span data-i18n="training_f4">Crisis Management &amp; Problem Solving</span></div>
+                    <div class="training-feature" data-aos="fade-right" data-aos-duration="800" data-aos-delay="500"><i class="fas fa-check-circle"></i><span data-i18n="training_f5">Cultural Sensitivity &amp; Diversity Training</span></div>
                 </div>
-                <p class="section-text hover-text-effect">
-                    Our training program is continuously updated to incorporate the latest industry standards and client expectations. We invest in our team's development because we believe that well-trained professionals deliver exceptional experiences.
-                </p>
+                <p class="section-text hover-text-effect" data-i18n="about_training_p2">Our training program is continuously updated to incorporate the latest industry standards and client expectations. We invest in our team's development because we believe that well-trained professionals deliver exceptional experiences.</p>
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                 <img src="assets/img/15.jpeg" alt="Professional training session" class="section-image img-fluid rounded shadow-lg hover-sway">
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 6 -->
-    <div class="decorative-divider decorative-bg-2">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-sparkles"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Community Impact Section -->
+
+    <div class="decorative-divider decorative-bg-2"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-sparkles"></i></div><div class="divider-line"></div></div>
+
     <section class="community-section py-5">
         <div class="container-custom">
             <div class="row align-items-center">
@@ -432,159 +281,92 @@
                 <div class="col-lg-6 text-content" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                     <h2 class="section-title hover-color-change">
                         <i class="fas fa-hands-helping icon-left"></i>
-                        Community Impact
+                        <span data-i18n="about_community_title">Community Impact</span>
                     </h2>
-                    <p class="section-text hover-text-effect">
-                        Beyond business success, Global Elite is committed to making a positive impact in our community. We believe in empowering young professionals and contributing to the growth of Cameroon's hospitality industry.
-                    </p>
-                    <p class="section-text hover-text-effect">
-                        Through our training programs, we provide valuable skills that extend beyond event management. Our hostesses gain confidence, communication skills, and professional experience that serve them in all aspects of their lives.
-                    </p>
-                    <p class="section-text hover-text-effect">
-                        We actively participate in community events, support local initiatives, and provide pro-bono services for charitable causes. Our commitment to social responsibility is integral to who we are as a company.
-                    </p>
+                    <p class="section-text hover-text-effect" data-i18n="about_community_p1">Beyond business success, Global Elite is committed to making a positive impact in our community. We believe in empowering young professionals and contributing to the growth of Cameroon's hospitality industry.</p>
+                    <p class="section-text hover-text-effect" data-i18n="about_community_p2">Through our training programs, we provide valuable skills that extend beyond event management. Our hostesses gain confidence, communication skills, and professional experience that serve them in all aspects of their lives.</p>
+                    <p class="section-text hover-text-effect" data-i18n="about_community_p3">We actively participate in community events, support local initiatives, and provide pro-bono services for charitable causes. Our commitment to social responsibility is integral to who we are as a company.</p>
                     <div class="impact-stats">
-                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800">
-                            <h4 class="impact-number">20+</h4>
-                            <p class="impact-label">Youth Trained</p>
-                        </div>
-                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200">
-                            <h4 class="impact-number">25+</h4>
-                            <p class="impact-label">Community Events</p>
-                        </div>
-                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="400">
-                            <h4 class="impact-number">15+</h4>
-                            <p class="impact-label">Charity Partners</p>
-                        </div>
+                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800"><h4 class="impact-number">20+</h4><p class="impact-label" data-i18n="impact1_label">Youth Trained</p></div>
+                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200"><h4 class="impact-number">25+</h4><p class="impact-label" data-i18n="impact2_label">Community Events</p></div>
+                        <div class="impact-stat" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="400"><h4 class="impact-number">15+</h4><p class="impact-label" data-i18n="impact3_label">Charity Partners</p></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 7 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Call to Action Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="about-cta-section py-5">
         <div class="container-custom text-center">
             <div class="about-cta-content" data-aos="fade-up" data-aos-duration="800">
-                <h2 class="cta-title">Ready to Experience the Global Elite Difference?</h2>
-                <p class="cta-text">
-                    Discover why leading companies and event planners trust us with their most important occasions. Let's create something extraordinary together.
-                </p>
+                <h2 class="cta-title" data-i18n="about_cta_title">Ready to Experience the Global Elite Difference?</h2>
+                <p class="cta-text" data-i18n="about_cta_text">Discover why leading companies and event planners trust us with their most important occasions. Let's create something extraordinary together.</p>
                 <div class="cta-buttons">
-                    <a href="contact.html" class="cta-button me-3 mb-3">Get in Touch</a>
-                    <a href="services.html" class="cta-button view-all-services mb-3">View Our Services</a>
+                    <a href="contact.html" class="cta-button me-3 mb-3" data-i18n="final_cta_btn1">Get in Touch</a>
+                    <a href="services.html" class="cta-button view-all-services mb-3" data-i18n="final_cta_btn2">View Our Services</a>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Footer Section - Contact information and social media links -->
+
     <footer class="footer-section">
         <div class="container-custom py-5">
             <div class="row">
-                <!-- Company Info Column -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800">
                     <img src="assets/Logo/logo2.png" alt="Global Elite Logo" class="footer-logo mb-3">
-                    <h4 class="footer-heading">Global Elite Hostessing Agency</h4>
-                    <p class="footer-text">
-                        Your premier partner for professional hostessing and event services in Cameroon. Excellence in every event, elegance in every detail.
-                    </p>
+                    <h4 class="footer-heading" data-i18n="footer_agency_name">Global Elite Hostessing Agency</h4>
+                    <p class="footer-text" data-i18n="footer_tagline_text">Your premier partner for professional hostessing and event services in Cameroon. Excellence in every event, elegance in every detail.</p>
                 </div>
-                
-                <!-- Quick Links Column -->
                 <div class="col-lg-2 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <h5 class="footer-heading">Quick Links</h5>
+                    <h5 class="footer-heading" data-i18n="footer_quick_links">Quick Links</h5>
                     <ul class="footer-links">
-                        <li><a href="index.html" class="hover-color-change">Home</a></li>
-                        <li><a href="about.html" class="hover-color-change">About Us</a></li>
-                        <li><a href="services.html" class="hover-color-change">Services</a></li>
-                        <li><a href="blog.html" class="hover-color-change">Blog</a></li>
-                        <li><a href="contact.html" class="hover-color-change">Contact</a></li>
+                        <li><a href="index.html" class="hover-color-change" data-i18n="nav_home">Home</a></li>
+                        <li><a href="about.html" class="hover-color-change" data-i18n="nav_about">About Us</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="nav_services">Services</a></li>
+                        <li><a href="blog.html" class="hover-color-change" data-i18n="nav_blog">Blog</a></li>
+                        <li><a href="gallery.html" class="hover-color-change" data-i18n="nav_gallery">Gallery</a></li>
+                        <li><a href="contact.html" class="hover-color-change" data-i18n="nav_contact">Contact</a></li>
                     </ul>
                 </div>
-                
-                <!-- Services Column -->
                 <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <h5 class="footer-heading">Our Services</h5>
+                    <h5 class="footer-heading" data-i18n="footer_our_services">Our Services</h5>
                     <ul class="footer-links">
-                        <li><a href="services.html" class="hover-color-change">Event Planning</a></li>
-                        <li><a href="services.html" class="hover-color-change">Corporate Functions</a></li>
-                        <li><a href="services.html" class="hover-color-change">Awards Ceremonies</a></li>
-                        <li><a href="services.html" class="hover-color-change">Brand Openings</a></li>
-                        <li><a href="services.html" class="hover-color-change">Hostessing Services</a></li>
-                        <li><a href="services.html" class="and-more-link hover-bounce">And More...</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc1">Event Planning</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc2">Corporate Functions</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc3">Awards Ceremonies</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc4">Brand Openings</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc5">Hostessing Services</a></li>
+                        <li><a href="services.html" class="and-more-link hover-bounce" data-i18n="footer_svc_more">And More...</a></li>
                     </ul>
                 </div>
-                
-                <!-- Contact Info Column -->
                 <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
-                    <h5 class="footer-heading">Contact Us</h5>
+                    <h5 class="footer-heading" data-i18n="footer_contact_us">Contact Us</h5>
                     <ul class="footer-contact">
-                        <li>
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Tiko, Southwest Region<br>Cameroon</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-envelope"></i>
-                            <span>eliteglobal225@gmail.com</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+237 689 94 81 44</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone-alt"></i>
-                            <span>+237 650 51 28 12</span>
-                        </li>
+                        <li><i class="fas fa-map-marker-alt"></i><span data-i18n="footer_address">Tiko, Southwest Region<br>Cameroon</span></li>
+                        <li><i class="fas fa-envelope"></i><span>eliteglobal225@gmail.com</span></li>
+                        <li><i class="fas fa-phone"></i><span>+237 689 94 81 44</span></li>
+                        <li><i class="fas fa-phone-alt"></i><span>+237 650 51 28 12</span></li>
                     </ul>
-                    
-                    <!-- FIXED: Social Media Icons - Same as Home Page -->
                     <div class="social-links mt-3">
-                        <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr" class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-facebook"></i>
-                        </a>
-                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-tiktok"></i>
-                        </a>
+                        <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr" class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
                     </div>
                 </div>
             </div>
-            
-            <!-- Footer Bottom - Copyright -->
             <div class="footer-bottom text-center mt-4 pt-4">
-                <p>&copy; 2025 Global Elite Hostessing Agency. All Rights Reserved.</p>
-                <p class="footer-tagline">Excellence • Elegance • Professionalism</p>
+                <p data-i18n="footer_copyright">&copy; 2025 Global Elite Hostessing Agency. All Rights Reserved.</p>
+                <p class="footer-tagline" data-i18n="footer_motto">Excellence &bull; Elegance &bull; Professionalism</p>
             </div>
         </div>
     </footer>
-    
-    <!-- Scroll to Top Button -->
-    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-    
-    <!-- AOS Library for Scroll Animations -->
+
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
-    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Main JavaScript -->
     <script src="js/script.js" defer></script>
 </body>
 </html>

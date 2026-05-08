@@ -2,389 +2,264 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5NL0S5DMB"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-L5NL0S5DMB'); </script>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Services - Global Elite Hostessing Agency</title>
-    
-    <!-- Bootstrap CSS for responsive grid system -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Font Awesome for social media icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Google Fonts for beautiful typography -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <!-- AOS Library for Scroll Animations -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
-    <!-- Purple Rain Effect Container - Creates falling purple raindrops -->
     <div class="purple-rain" id="purpleRain"></div>
-    
-    <!-- Background Pattern -->
     <div class="background-pattern"></div>
-    
-    <!-- Navigation Bar - Sticky navigation with logo and menu links -->
+
     <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
         <div class="container">
-            <!-- Logo -->
             <a class="navbar-brand" href="index.html">
                 <img src="assets/Logo/logo2.png" alt="Global Elite Hostessing Agency Logo" class="logo-img">
             </a>
-            
-            <!-- Mobile Menu Toggle Button -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            
-            <!-- Navigation Menu Links -->
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="blog.html">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav_about">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html" data-i18n="nav_blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    <li class="nav-item dropdown lang-switcher-item ms-lg-2 mt-2 mt-lg-0">
+                        <button class="lang-dropdown-btn" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span id="currentFlag">&#127468;&#127463;</span>
+                            <span id="currentCode">EN</span>
+                            <i class="fas fa-chevron-down lang-chevron"></i>
+                        </button>
+                        <ul class="dropdown-menu lang-dropdown-menu" aria-labelledby="langDropdown">
+                            <li><button class="lang-option" onclick="switchLanguage('en')" data-lang="en"><span class="lang-flag-opt">&#127468;&#127463;</span><span class="lang-name-opt">English</span><span class="lang-abbr-opt">EN</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('fr')" data-lang="fr"><span class="lang-flag-opt">&#127467;&#127479;</span><span class="lang-name-opt">Fran&ccedil;ais</span><span class="lang-abbr-opt">FR</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('es')" data-lang="es"><span class="lang-flag-opt">&#127466;&#127480;</span><span class="lang-name-opt">Espa&ntilde;ol</span><span class="lang-abbr-opt">ES</span></button></li>
+                            <li><button class="lang-option" onclick="switchLanguage('de')" data-lang="de"><span class="lang-flag-opt">&#127465;&#127466;</span><span class="lang-name-opt">Deutsch</span><span class="lang-abbr-opt">DE</span></button></li>
+                        </ul>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-    
-    <!-- Services Hero Section -->
+
     <section class="services-hero-section">
         <div class="services-hero-overlay"></div>
         <div class="services-hero-content">
-            <h1 class="services-hero-title" data-aos="fade-up" data-aos-duration="1000">Our Premium Services</h1>
-            <p class="services-hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">Excellence in Every Event Experience</p>
+            <h1 class="services-hero-title" data-aos="fade-up" data-aos-duration="1000" data-i18n="svc_hero_title">Our Premium Services</h1>
+            <p class="services-hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-i18n="svc_hero_subtitle">Excellence in Every Event Experience</p>
             <div class="services-hero-stats" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="60">0+</h3>
-                    <p class="stat-label">Events Served</p>
+                    <p class="stat-label" data-i18n="svc_stat1">Events Served</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="20">0+</h3>
-                    <p class="stat-label">Professional Staff</p>
+                    <p class="stat-label" data-i18n="svc_stat2">Professional Staff</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="98">0%</h3>
-                    <p class="stat-label">Client Satisfaction</p>
+                    <p class="stat-label" data-i18n="svc_stat3">Client Satisfaction</p>
                 </div>
                 <div class="stat-item">
                     <h3 class="stat-number" data-counter="15">0+</h3>
-                    <p class="stat-label">Service Categories</p>
+                    <p class="stat-label" data-i18n="svc_stat4">Service Categories</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 1 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-concierge-bell"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Main Services Introduction -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-concierge-bell"></i></div><div class="divider-line"></div></div>
+
     <section class="services-intro-section container-custom py-5">
         <div class="row align-items-center">
             <div class="col-lg-6 mb-4 mb-lg-0 text-content" data-aos="fade-right" data-aos-duration="800">
                 <h2 class="section-title hover-color-change">
                     <i class="fas fa-star icon-left"></i>
-                    Comprehensive Event Solutions
+                    <span data-i18n="svc_intro_title">Comprehensive Event Solutions</span>
                 </h2>
-                <p class="section-text hover-text-effect">
-                    At Global Elite Hostessing Agency, we offer a comprehensive suite of premium services designed to elevate every aspect of your event. From intimate gatherings to grand celebrations, our team of professionally trained staff ensures flawless execution and unforgettable experiences.
-                </p>
-                <p class="section-text hover-text-effect">
-                    Each service is tailored to meet your specific needs, combining elegance, professionalism, and attention to detail. We understand that every event is unique, and we pride ourselves on delivering personalized solutions that exceed expectations.
-                </p>
-                <a href="contact.html" class="cta-button hover-bounce">
-                    <i class="fas fa-arrow-right icon-right"></i>
-                    Book Our Services
-                </a>
+                <p class="section-text hover-text-effect" data-i18n="svc_intro_p1">At Global Elite Hostessing Agency, we offer a comprehensive suite of premium services designed to elevate every aspect of your event. From intimate gatherings to grand celebrations, our team of professionally trained staff ensures flawless execution and unforgettable experiences.</p>
+                <p class="section-text hover-text-effect" data-i18n="svc_intro_p2">Each service is tailored to meet your specific needs, combining elegance, professionalism, and attention to detail. We understand that every event is unique, and we pride ourselves on delivering personalized solutions that exceed expectations.</p>
+                <a href="contact.html" class="cta-button hover-bounce" data-i18n="svc_intro_cta">Book Our Services</a>
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                 <img src="assets/img/12.jpg" alt="Professional event services" class="section-image img-fluid rounded shadow-lg hover-bounce">
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 2 -->
-    <div class="decorative-divider decorative-bg-2">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-sparkles"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Core Services Section -->
+
+    <div class="decorative-divider decorative-bg-2"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-sparkles"></i></div><div class="divider-line"></div></div>
+
     <section class="core-services-section py-5">
         <div class="container-custom">
             <div class="text-center mb-5">
                 <h2 class="main-heading hover-color-change" data-aos="fade-up" data-aos-duration="800">
                     <i class="fas fa-crown icon-left"></i>
-                    Our Core Services
+                    <span data-i18n="core_svc_heading">Our Core Services</span>
                 </h2>
-                <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">Premium solutions for extraordinary events</p>
+                <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200" data-i18n="core_svc_sub">Premium solutions for extraordinary events</p>
             </div>
-            
             <div class="row">
-                <!-- Hostessing & Ushering -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-user-friends"></i>
-                        </div>
-                        <h4 class="service-feature-title">Hostessing & Ushering Services</h4>
-                        <p class="service-feature-text">
-                            Professional hostesses and ushers to welcome guests, manage registration, and ensure smooth event flow with elegance and grace.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-user-friends"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs1_title">Hostessing &amp; Ushering Services</h4>
+                        <p class="service-feature-text" data-i18n="cs1_text">Professional hostesses and ushers to welcome guests, manage registration, and ensure smooth event flow with elegance and grace.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Guest Welcome & Registration</li>
-                            <li><i class="fas fa-check"></i> VIP Guest Management</li>
-                            <li><i class="fas fa-check"></i> Information Assistance</li>
-                            <li><i class="fas fa-check"></i> Crowd Flow Management</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs1_f1">Guest Welcome &amp; Registration</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs1_f2">VIP Guest Management</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs1_f3">Information Assistance</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs1_f4">Crowd Flow Management</span></li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Brides Maids -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-heart"></i>
-                        </div>
-                        <h4 class="service-feature-title">Brides Maids Services</h4>
-                        <p class="service-feature-text">
-                            Elegant and supportive bridesmaids to assist the bride, manage wedding details, and ensure the perfect wedding day experience.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-heart"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs2_title">Brides Maids Services</h4>
+                        <p class="service-feature-text" data-i18n="cs2_text">Elegant and supportive bridesmaids to assist the bride, manage wedding details, and ensure the perfect wedding day experience.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Bride Assistance & Support</li>
-                            <li><i class="fas fa-check"></i> Wedding Day Coordination</li>
-                            <li><i class="fas fa-check"></i> Guest Management</li>
-                            <li><i class="fas fa-check"></i> Emergency Support</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs2_f1">Bride Assistance &amp; Support</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs2_f2">Wedding Day Coordination</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs2_f3">Guest Management</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs2_f4">Emergency Support</span></li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Event Planning -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-calendar-alt"></i>
-                        </div>
-                        <h4 class="service-feature-title">Event Planning</h4>
-                        <p class="service-feature-text">
-                            Comprehensive event planning services from concept to execution, ensuring every detail is perfectly managed and executed.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-calendar-alt"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs3_title">Event Planning</h4>
+                        <p class="service-feature-text" data-i18n="cs3_text">Comprehensive event planning services from concept to execution, ensuring every detail is perfectly managed and executed.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Concept Development</li>
-                            <li><i class="fas fa-check"></i> Vendor Coordination</li>
-                            <li><i class="fas fa-check"></i> Timeline Management</li>
-                            <li><i class="fas fa-check"></i> On-site Supervision</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs3_f1">Concept Development</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs3_f2">Vendor Coordination</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs3_f3">Timeline Management</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs3_f4">On-site Supervision</span></li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Surprise Parties -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-gift"></i>
-                        </div>
-                        <h4 class="service-feature-title">Surprise Parties</h4>
-                        <p class="service-feature-text">
-                            Masterfully planned and executed surprise parties that create unforgettable moments and cherished memories for your loved ones.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-gift"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs4_title">Surprise Parties</h4>
+                        <p class="service-feature-text" data-i18n="cs4_text">Masterfully planned and executed surprise parties that create unforgettable moments and cherished memories for your loved ones.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Secret Planning</li>
-                            <li><i class="fas fa-check"></i> Theme Development</li>
-                            <li><i class="fas fa-check"></i> Guest Coordination</li>
-                            <li><i class="fas fa-check"></i> Perfect Reveal Execution</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs4_f1">Secret Planning</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs4_f2">Theme Development</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs4_f3">Guest Coordination</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs4_f4">Perfect Reveal Execution</span></li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Staffing Solutions -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="400">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h4 class="service-feature-title">Event Staffing Solutions</h4>
-                        <p class="service-feature-text">
-                            Professional staffing for all types of events, providing trained personnel to ensure seamless operations and exceptional service.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-users"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs5_title">Event Staffing Solutions</h4>
+                        <p class="service-feature-text" data-i18n="cs5_text">Professional staffing for all types of events, providing trained personnel to ensure seamless operations and exceptional service.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Professional Event Staff</li>
-                            <li><i class="fas fa-check"></i> Specialized Roles</li>
-                            <li><i class="fas fa-check"></i> Flexible Staffing Options</li>
-                            <li><i class="fas fa-check"></i> Quality Assurance</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs5_f1">Professional Event Staff</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs5_f2">Specialized Roles</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs5_f3">Flexible Staffing Options</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs5_f4">Quality Assurance</span></li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Additional Services -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="500">
                     <div class="service-feature-card">
-                        <div class="service-icon">
-                            <i class="fas fa-plus-circle"></i>
-                        </div>
-                        <h4 class="service-feature-title">Additional Services</h4>
-                        <p class="service-feature-text">
-                            Comprehensive support services including promotional staffing, brand ambassadors, and specialized event support personnel.
-                        </p>
+                        <div class="service-icon"><i class="fas fa-plus-circle"></i></div>
+                        <h4 class="service-feature-title" data-i18n="cs6_title">Additional Services</h4>
+                        <p class="service-feature-text" data-i18n="cs6_text">Comprehensive support services including promotional staffing, brand ambassadors, and specialized event support personnel.</p>
                         <ul class="service-features-list">
-                            <li><i class="fas fa-check"></i> Promotional Staff</li>
-                            <li><i class="fas fa-check"></i> Brand Ambassadors</li>
-                            <li><i class="fas fa-check"></i> Product Demonstrators</li>
-                            <li><i class="fas fa-check"></i> Specialized Event Support</li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs6_f1">Promotional Staff</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs6_f2">Brand Ambassadors</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs6_f3">Product Demonstrators</span></li>
+                            <li><i class="fas fa-check"></i><span data-i18n="cs6_f4">Specialized Event Support</span></li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 3 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Event Types Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="event-types-section container-custom py-5">
         <div class="text-center mb-5">
             <h2 class="main-heading hover-color-change" data-aos="fade-up" data-aos-duration="800">
                 <i class="fas fa-calendar-star icon-left"></i>
-                Events We Specialize In
+                <span data-i18n="evt_types_heading">Events We Specialize In</span>
             </h2>
-            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">Transforming visions into unforgettable experiences</p>
+            <p class="sub-heading" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200" data-i18n="evt_types_sub">Transforming visions into unforgettable experiences</p>
         </div>
-        
         <div class="row">
-            <!-- Weddings -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-ring"></i>
-                    </div>
-                    <h5 class="event-type-title">Weddings</h5>
-                    <p class="event-type-text">Creating magical moments for your special day with elegance and precision.</p>
+                    <div class="event-icon"><i class="fas fa-ring"></i></div>
+                    <h5 class="event-type-title" data-i18n="et1_title">Weddings</h5>
+                    <p class="event-type-text" data-i18n="et1_text">Creating magical moments for your special day with elegance and precision.</p>
                 </div>
             </div>
-            
-            <!-- Birthday Parties -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-birthday-cake"></i>
-                    </div>
-                    <h5 class="event-type-title">Birthday Parties</h5>
-                    <p class="event-type-text">Memorable celebrations tailored to honor life's special milestones.</p>
+                    <div class="event-icon"><i class="fas fa-birthday-cake"></i></div>
+                    <h5 class="event-type-title" data-i18n="et2_title">Birthday Parties</h5>
+                    <p class="event-type-text" data-i18n="et2_text">Memorable celebrations tailored to honor life's special milestones.</p>
                 </div>
             </div>
-            
-            <!-- Trade Fairs -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-warehouse"></i>
-                    </div>
-                    <h5 class="event-type-title">Trade Fairs</h5>
-                    <p class="event-type-text">Professional representation and engagement at business exhibitions.</p>
+                    <div class="event-icon"><i class="fas fa-warehouse"></i></div>
+                    <h5 class="event-type-title" data-i18n="et3_title">Trade Fairs</h5>
+                    <p class="event-type-text" data-i18n="et3_text">Professional representation and engagement at business exhibitions.</p>
                 </div>
             </div>
-            
-            <!-- Graduation Parties -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h5 class="event-type-title">Graduation Parties</h5>
-                    <p class="event-type-text">Celebrating academic achievements with style and sophistication.</p>
+                    <div class="event-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h5 class="event-type-title" data-i18n="et4_title">Graduation Parties</h5>
+                    <p class="event-type-text" data-i18n="et4_text">Celebrating academic achievements with style and sophistication.</p>
                 </div>
             </div>
-            
-            <!-- Award Ceremonies -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                    <h5 class="event-type-title">Award Ceremonies</h5>
-                    <p class="event-type-text">Prestigious events honoring excellence and achievement.</p>
+                    <div class="event-icon"><i class="fas fa-trophy"></i></div>
+                    <h5 class="event-type-title" data-i18n="et5_title">Award Ceremonies</h5>
+                    <p class="event-type-text" data-i18n="et5_text">Prestigious events honoring excellence and achievement.</p>
                 </div>
             </div>
-            
-            <!-- Corporate Functions -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <h5 class="event-type-title">Corporate Functions</h5>
-                    <p class="event-type-text">Professional events that reflect your company's excellence.</p>
+                    <div class="event-icon"><i class="fas fa-building"></i></div>
+                    <h5 class="event-type-title" data-i18n="et6_title">Corporate Functions</h5>
+                    <p class="event-type-text" data-i18n="et6_text">Professional events that reflect your company's excellence.</p>
                 </div>
             </div>
-            
-            <!-- Product Launches -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
                 <div class="event-type-card">
-                    <div class="event-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h5 class="event-type-title">Product Launches</h5>
-                    <p class="event-type-text">Creating buzz and excitement for new product introductions.</p>
+                    <div class="event-icon"><i class="fas fa-rocket"></i></div>
+                    <h5 class="event-type-title" data-i18n="et7_title">Product Launches</h5>
+                    <p class="event-type-text" data-i18n="et7_text">Creating buzz and excitement for new product introductions.</p>
                 </div>
             </div>
-            
-            <!-- And Any Other Event -->
             <div class="col-lg-3 col-md-4 col-sm-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="700">
                 <div class="event-type-card special-card">
-                    <div class="event-icon">
-                        <i class="fas fa-infinity"></i>
-                    </div>
-                    <h5 class="event-type-title">And Any Other Event</h5>
-                    <p class="event-type-text">Your vision, our expertise. We bring excellence to any occasion you imagine.</p>
+                    <div class="event-icon"><i class="fas fa-infinity"></i></div>
+                    <h5 class="event-type-title" data-i18n="et8_title">And Any Other Event</h5>
+                    <p class="event-type-text" data-i18n="et8_text">Your vision, our expertise. We bring excellence to any occasion you imagine.</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 4 -->
-    <div class="decorative-divider decorative-bg-2">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-sparkles"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Service Process Section -->
+
+    <div class="decorative-divider decorative-bg-2"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-sparkles"></i></div><div class="divider-line"></div></div>
+
     <section class="service-process-section py-5">
         <div class="container-custom">
             <div class="row align-items-center">
@@ -394,38 +269,36 @@
                 <div class="col-lg-6 text-content" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                     <h2 class="section-title hover-color-change">
                         <i class="fas fa-cogs icon-left"></i>
-                        Our Service Process
+                        <span data-i18n="process_title">Our Service Process</span>
                     </h2>
-                    <p class="section-text hover-text-effect">
-                        We follow a meticulous process to ensure every event receives the attention to detail and professional excellence it deserves. Our approach combines strategic planning with flawless execution.
-                    </p>
+                    <p class="section-text hover-text-effect" data-i18n="process_intro">We follow a meticulous process to ensure every event receives the attention to detail and professional excellence it deserves. Our approach combines strategic planning with flawless execution.</p>
                     <div class="process-steps">
                         <div class="process-step" data-aos="fade-left" data-aos-duration="800" data-aos-delay="300">
                             <div class="step-number">1</div>
                             <div class="step-content">
-                                <h5>Consultation & Planning</h5>
-                                <p>We begin with understanding your vision, requirements, and expectations to create a customized plan.</p>
+                                <h5 data-i18n="step1_title">Consultation &amp; Planning</h5>
+                                <p data-i18n="step1_text">We begin with understanding your vision, requirements, and expectations to create a customized plan.</p>
                             </div>
                         </div>
                         <div class="process-step" data-aos="fade-left" data-aos-duration="800" data-aos-delay="400">
                             <div class="step-number">2</div>
                             <div class="step-content">
-                                <h5>Staff Selection & Training</h5>
-                                <p>We carefully select and train our team members specifically for your event requirements.</p>
+                                <h5 data-i18n="step2_title">Staff Selection &amp; Training</h5>
+                                <p data-i18n="step2_text">We carefully select and train our team members specifically for your event requirements.</p>
                             </div>
                         </div>
                         <div class="process-step" data-aos="fade-left" data-aos-duration="800" data-aos-delay="500">
                             <div class="step-number">3</div>
                             <div class="step-content">
-                                <h5>Execution & Management</h5>
-                                <p>Our team executes the plan with precision, managing every aspect of your event seamlessly.</p>
+                                <h5 data-i18n="step3_title">Execution &amp; Management</h5>
+                                <p data-i18n="step3_text">Our team executes the plan with precision, managing every aspect of your event seamlessly.</p>
                             </div>
                         </div>
                         <div class="process-step" data-aos="fade-left" data-aos-duration="800" data-aos-delay="600">
                             <div class="step-number">4</div>
                             <div class="step-content">
-                                <h5>Post-Event Follow-up</h5>
-                                <p>We ensure your complete satisfaction with our services and gather feedback for continuous improvement.</p>
+                                <h5 data-i18n="step4_title">Post-Event Follow-up</h5>
+                                <p data-i18n="step4_text">We ensure your complete satisfaction with our services and gather feedback for continuous improvement.</p>
                             </div>
                         </div>
                     </div>
@@ -433,131 +306,78 @@
             </div>
         </div>
     </section>
-    
-    <!-- Decorative Line Break 5 -->
-    <div class="decorative-divider decorative-bg-1">
-        <div class="divider-line"></div>
-        <div class="divider-icon">
-            <i class="fas fa-crown"></i>
-        </div>
-        <div class="divider-line"></div>
-    </div>
-    
-    <!-- Services CTA Section -->
+
+    <div class="decorative-divider decorative-bg-1"><div class="divider-line"></div><div class="divider-icon"><i class="fas fa-crown"></i></div><div class="divider-line"></div></div>
+
     <section class="services-cta-section py-5">
         <div class="container-custom text-center">
             <div class="services-cta-content" data-aos="fade-up" data-aos-duration="800">
-                <h2 class="cta-title">Ready to Elevate Your Next Event?</h2>
-                <p class="cta-text">
-                    Experience the Global Elite difference. Let us transform your vision into an unforgettable reality with our premium services and professional expertise.
-                </p>
+                <h2 class="cta-title" data-i18n="svc_cta_title">Ready to Elevate Your Next Event?</h2>
+                <p class="cta-text" data-i18n="svc_cta_text">Experience the Global Elite difference. Let us transform your vision into an unforgettable reality with our premium services and professional expertise.</p>
                 <div class="cta-buttons">
-                    <a href="contact.html" class="cta-button me-3 mb-3">Get a Quote</a>
-                    <a href="contact.html" class="cta-button view-all-services mb-3">Schedule Consultation</a>
+                    <a href="contact.html" class="cta-button me-3 mb-3" data-i18n="svc_cta_btn1">Get a Quote</a>
+                    <a href="contact.html" class="cta-button view-all-services mb-3" data-i18n="svc_cta_btn2">Schedule Consultation</a>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Footer Section - Contact information and social media links -->
+
     <footer class="footer-section">
         <div class="container-custom py-5">
             <div class="row">
-                <!-- Company Info Column -->
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800">
                     <img src="assets/Logo/logo2.png" alt="Global Elite Logo" class="footer-logo mb-3">
-                    <h4 class="footer-heading">Global Elite Hostessing Agency</h4>
-                    <p class="footer-text">
-                        Your premier partner for professional hostessing and event services in Cameroon. Excellence in every event, elegance in every detail.
-                    </p>
+                    <h4 class="footer-heading" data-i18n="footer_agency_name">Global Elite Hostessing Agency</h4>
+                    <p class="footer-text" data-i18n="footer_tagline_text">Your premier partner for professional hostessing and event services in Cameroon. Excellence in every event, elegance in every detail.</p>
                 </div>
-                
-                <!-- Quick Links Column -->
                 <div class="col-lg-2 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <h5 class="footer-heading">Quick Links</h5>
+                    <h5 class="footer-heading" data-i18n="footer_quick_links">Quick Links</h5>
                     <ul class="footer-links">
-                        <li><a href="index.html" class="hover-color-change">Home</a></li>
-                        <li><a href="about.html" class="hover-color-change">About Us</a></li>
-                        <li><a href="services.html" class="hover-color-change">Services</a></li>
-                        <li><a href="blog.html" class="hover-color-change">Blog</a></li>
-                        <li><a href="contact.html" class="hover-color-change">Contact</a></li>
+                        <li><a href="index.html" class="hover-color-change" data-i18n="nav_home">Home</a></li>
+                        <li><a href="about.html" class="hover-color-change" data-i18n="nav_about">About Us</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="nav_services">Services</a></li>
+                        <li><a href="blog.html" class="hover-color-change" data-i18n="nav_blog">Blog</a></li>
+                        <li><a href="gallery.html" class="hover-color-change" data-i18n="nav_gallery">Gallery</a></li>
+                        <li><a href="contact.html" class="hover-color-change" data-i18n="nav_contact">Contact</a></li>
                     </ul>
                 </div>
-                
-                <!-- Services Column -->
                 <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <h5 class="footer-heading">Our Services</h5>
+                    <h5 class="footer-heading" data-i18n="footer_our_services">Our Services</h5>
                     <ul class="footer-links">
-                        <li><a href="services.html" class="hover-color-change">Event Planning</a></li>
-                        <li><a href="services.html" class="hover-color-change">Corporate Functions</a></li>
-                        <li><a href="services.html" class="hover-color-change">Awards Ceremonies</a></li>
-                        <li><a href="services.html" class="hover-color-change">Brand Openings</a></li>
-                        <li><a href="services.html" class="hover-color-change">Hostessing Services</a></li>
-                        <li><a href="services.html" class="and-more-link hover-bounce">And More...</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc1">Event Planning</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc2">Corporate Functions</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc3">Awards Ceremonies</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc4">Brand Openings</a></li>
+                        <li><a href="services.html" class="hover-color-change" data-i18n="footer_svc5">Hostessing Services</a></li>
+                        <li><a href="services.html" class="and-more-link hover-bounce" data-i18n="footer_svc_more">And More...</a></li>
                     </ul>
                 </div>
-                
-                <!-- Contact Info Column -->
                 <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
-                    <h5 class="footer-heading">Contact Us</h5>
+                    <h5 class="footer-heading" data-i18n="footer_contact_us">Contact Us</h5>
                     <ul class="footer-contact">
-                        <li>
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Tiko, Southwest Region<br>Cameroon</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-envelope"></i>
-                            <span>eliteglobal225@gmail.com</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+237 689 94 81 44</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone-alt"></i>
-                            <span>+237 650 51 28 12</span>
-                        </li>
+                        <li><i class="fas fa-map-marker-alt"></i><span data-i18n="footer_address">Tiko, Southwest Region<br>Cameroon</span></li>
+                        <li><i class="fas fa-envelope"></i><span>eliteglobal225@gmail.com</span></li>
+                        <li><i class="fas fa-phone"></i><span>+237 689 94 81 44</span></li>
+                        <li><i class="fas fa-phone-alt"></i><span>+237 650 51 28 12</span></li>
                     </ul>
-                    
-                    <!-- FIXED: Social Media Icons - Same as Home Page -->
                     <div class="social-links mt-3">
-                        <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr"
-                            class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-facebook"></i>
-                        </a>
-                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-tiktok"></i>
-                        </a>
+                        <a href="https://wa.me/237689948144" class="social-link-fixed" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/share/1C69LLznnq/?mibextid=wwXIfr" class="social-link-fixed" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/globalelite.hostessingagency" class="social-link-fixed" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@globalelite.agency" class="social-link-fixed" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
                     </div>
                 </div>
             </div>
-            
-            <!-- Footer Bottom - Copyright -->
             <div class="footer-bottom text-center mt-4 pt-4">
-                <p>&copy; 2025 Global Elite Hostessing Agency. All Rights Reserved.</p>
-                <p class="footer-tagline">Excellence • Elegance • Professionalism</p>
+                <p data-i18n="footer_copyright">&copy; 2025 Global Elite Hostessing Agency. All Rights Reserved.</p>
+                <p class="footer-tagline" data-i18n="footer_motto">Excellence &bull; Elegance &bull; Professionalism</p>
             </div>
         </div>
     </footer>
-    
-    <!-- Scroll to Top Button -->
-    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-    
-    <!-- AOS Library for Scroll Animations -->
+
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
-    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Main JavaScript -->
     <script src="js/script.js" defer></script>
 </body>
 </html>
